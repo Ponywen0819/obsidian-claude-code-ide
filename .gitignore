@@ -1,0 +1,8 @@
+node_modules/
+# build artifacts (esbuild output) — root-anchored so src/styles.css is kept
+/main.js
+/main.css
+/styles.css
+test/_bundle.mjs
+*.map
+.DS_Store

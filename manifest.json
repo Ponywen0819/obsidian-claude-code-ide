@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-claude-code-ide",
+  "name": "Claude Code IDE",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Connect the Claude Code CLI to Obsidian like VS Code: read selection / open files, open files, show diffs, and run an embedded claude terminal.",
+  "author": "pony",
+  "isDesktopOnly": true
+}

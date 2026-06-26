@@ -1,0 +1,34 @@
+.claude-terminal-host {
+  height: 100%;
+  padding: 4px;
+  background: var(--background-primary);
+}
+.claude-terminal-host .xterm {
+  height: 100%;
+}
+
+.claude-diff-body {
+  max-height: 55vh;
+  overflow: auto;
+  font-family: var(--font-monospace);
+  font-size: 12px;
+  white-space: pre;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 6px;
+}
+.claude-diff-line {
+  padding: 0 4px;
+}
+.claude-diff-add {
+  background: rgba(0, 200, 80, 0.15);
+}
+.claude-diff-del {
+  background: rgba(255, 70, 70, 0.15);
+}
+.claude-diff-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 12px;
+}

@@ -1,0 +1,29 @@
+{
+  "name": "obsidian-claude-code-ide",
+  "version": "0.1.0",
+  "description": "Claude Code IDE integration for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "esbuild src/ide-server.ts --bundle --format=esm --platform=node --external:ws --outfile=test/_bundle.mjs && node test/server.test.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/xterm": "^5.5.0",
+    "ws": "^8.18.0"
+  },
+  "optionalDependencies": {
+    "node-pty": "^1.0.0"
+  },
+  "devDependencies": {
+    "@codemirror/view": "^6.0.0",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.21.5",
+    "obsidian": "latest",
+    "typescript": "^5.5.0"
+  }
+}
